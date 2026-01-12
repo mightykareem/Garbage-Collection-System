@@ -1,0 +1,7 @@
+controller1 pass123 CONTROLLER Admin Controller
+driver1 pass123 DRIVER Ahmed Khan
+driver2 pass123 DRIVER Fatima Ali
+driver3 pass123 DRIVER Hassan Ahmed
+driver4 pass123 DRIVER Zainab Malik
+driver5 pass123 DRIVER Muhammad Hassan
+driver pass456 driver j
